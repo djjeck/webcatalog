@@ -30,7 +30,7 @@
     "cors": "^2.8.5",
     "dotenv": "^17.4.2",
     "express": "^5.2.1",
-    "node-cron": "^3.0.3"
+    "node-cron": "^4.5.0"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
